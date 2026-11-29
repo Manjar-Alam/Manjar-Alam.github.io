@@ -411,6 +411,20 @@ DELHI-THE URBAN FABRIC
 
 [View Project](30_day_map/maps_md/day-28.md){ .md-button }
 </div>
+
+<!-- Day 29 -->
+<div class="project-card" markdown>
+![Raster](30_day_map/maps_png/day_29_raster.png)
+
+**[Day 29. Raster](30_day_map/maps_md/day-29.md)**
+
+
+ The Landscape in Pixels
+
+ `Raster` `Bihar` `Multispectral`  
+
+[View Project](30_day_map/maps_md/day-29.md){ .md-button }
+</div>
 ---
 ## Explore the Maps
 </div>
