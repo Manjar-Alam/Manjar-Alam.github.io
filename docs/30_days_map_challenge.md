@@ -422,10 +422,24 @@ DELHI-THE URBAN FABRIC
  The Landscape in Pixels
 
  `Raster` `Bihar` `Multispectral`  
-
 [View Project](30_day_map/maps_md/day-29.md){ .md-button }
 </div>
+
+<!-- Day 30 -->
+<div class="project-card" markdown>
+![Pen & Paper](30_day_map/maps_png/day_30_pen_paper.png)
+**[Day 30. Pen & Paper](30_day_map/maps_md/day-30.md)**
+
+
+ Alappuzha - The Land of Backwaters
+
+ `Pen & Paper` `Kerala` `Traditional-Cartography`  
+
+[View Project](30_day_map/maps_md/day-30.md){ .md-button }
+</div>
+
 ---
 ## Explore the Maps
 </div>
+
 Each project page provides a summary of the map, its methods and tools, and links to the interactive HTML output and source code where available. The gallery is a showcase of geospatial learning, experimentation, and cartographic design.
