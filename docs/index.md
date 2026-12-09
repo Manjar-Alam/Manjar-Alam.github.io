@@ -27,8 +27,9 @@ My research interests include **precision agriculture, groundwater recharge mapp
 </div>
 
 <div class="about-image">
-  <img src="assets/images/about.png" alt="About">
-<p><a href="https://nihroorkee.gov.in/" target="_blank" rel="noopener">Geo Innovation Challenge 2022 at NIH, Roorkee</a></p>
+  <img src="assets/images/about.png"
+       alt="Manjar Alam at Kufri, Himachal Pradesh, India">
+  <p style="text-align: center;">Kufri, Himachal Pradesh, India</p>
 </div>
 
 </div>
